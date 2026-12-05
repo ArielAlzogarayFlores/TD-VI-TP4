@@ -1,0 +1,28 @@
+task: detect
+name: TP4 Checkout Dataset
+description: Dataset para el trabajo practico 4 de TD6.
+bytes: 90890793
+url: https://platform.ultralytics.com/klaus-2/datasets/tp4-checkout-dataset
+version: latest
+created_at: "2026-12-05T02:09:14.657Z"
+updated_at: "2026-12-05T14:17:13.556Z"
+names:
+  0: pure_tomate_carrefour
+  1: pure_tomate_huerta
+  2: leche_tregar_descremada
+  3: leche_tregar_entera
+  4: leche_tres_ninas_liviana
+  5: aceto_espeso
+  6: aceto_balsamico
+  7: aceite_oliva_carrefour
+  8: aceite_oliva_pietro
+  9: granola_chocolate
+  10: granola_mani
+  11: nespresso_roma
+  12: nespresso_volluto
+  13: nespresso_livanto
+test: images/test
+train: images/train
+val: images/val
+hash: b42061d8
+complete: true
