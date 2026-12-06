@@ -1,3 +1,16 @@
-/.venv/
-/yolov8n.pt
+# Entorno virtual y otras cosas temporales
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+ 
+# Ultralytics y output
+/yolo*.pt
 /runs/
+/tracking_*.mp4
+datasets/**/*.cache
+datasets/.*.cache
+datasets/.*.lock
